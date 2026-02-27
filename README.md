@@ -3,11 +3,12 @@
 
 - AI Infra cpp基础
 - 量化基础
+- Qwen3 4B全流程推理
 
 ## 待更新
 
-- Qwen3 4B全流程推理
 - Cuda基础
+- Qwen3 4B FP8反量化算子实现
 
 ## 学习路线
 
